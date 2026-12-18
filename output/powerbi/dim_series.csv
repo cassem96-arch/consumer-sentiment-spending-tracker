@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+UMCSENT,Consumer Sentiment Index,index,pct,"Monthly, index 1966:Q1=100",True,True
+PCE,Personal Consumption (Nominal),$B,pct,"Monthly, billions of dollars",False,False
+PCEC96,Real Personal Consumption,$B,pct,"Monthly, chained 2017 $B",False,False
+DSPIC96,Real Disposable Personal Income,$B,pct,"Monthly, chained 2017 $B",False,False
+PSAVERT,Personal Saving Rate,%,diff,"Monthly, percent",False,False

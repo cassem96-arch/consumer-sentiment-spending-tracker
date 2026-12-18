@@ -1,0 +1,6 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+DSPIC96,Real Disposable Personal Income,17679.6,18460.3,-0.006493,2025-05-01
+PCE,Personal Consumption (Nominal),19239.6,22562.2,-0.00285,2025-01-01
+PCEC96,Real Personal Consumption,15744.7,17008.8,-0.007257,2025-02-01
+PSAVERT,Personal Saving Rate,3.6,7.2,-3.6,2026-09-01
+UMCSENT,Consumer Sentiment Index,44.8,79.4,-0.435768,2026-05-01

@@ -1,0 +1,16 @@
+series_id,series_name,regime,obs_count,avg_value,avg_change,avg_abs_change,unusual_moves
+DSPIC96,Real Disposable Personal Income,Low,12,18266.8917,0.000604,0.002948,2.0
+DSPIC96,Real Disposable Personal Income,Medium,11,18123.5818,0.001849,0.002295,2.0
+DSPIC96,Real Disposable Personal Income,High,11,17832.9091,0.0019,0.001984,1.0
+PCE,Personal Consumption (Nominal),Low,12,21685.0917,0.004944,0.004944,5.0
+PCE,Personal Consumption (Nominal),Medium,11,20883.6727,0.004407,0.004407,2.0
+PCE,Personal Consumption (Nominal),High,11,19863.3818,0.004854,0.005372,7.0
+PCEC96,Real Personal Consumption,Low,12,16714.75,0.001901,0.002234,5.0
+PCEC96,Real Personal Consumption,Medium,11,16440.6636,0.002293,0.002612,0.0
+PCEC96,Real Personal Consumption,High,11,16044.6455,0.002436,0.004,5.0
+PSAVERT,Personal Saving Rate,Low,12,4.6917,-0.125,0.308333,1.0
+PSAVERT,Personal Saving Rate,Medium,11,5.4727,-0.045455,0.190909,1.0
+PSAVERT,Personal Saving Rate,High,11,6.2455,-0.045455,0.281818,4.0
+UMCSENT,Consumer Sentiment Index,Low,12,50.5917,-0.031439,0.055133,0.0
+UMCSENT,Consumer Sentiment Index,Medium,11,59.9909,0.003067,0.067253,3.0
+UMCSENT,Consumer Sentiment Index,High,11,73.4455,0.004528,0.041495,0.0

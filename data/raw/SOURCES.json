@@ -1,0 +1,66 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "UMCSENT",
+      "name": "Consumer Sentiment Index",
+      "frequency": "Monthly, index 1966:Q1=100",
+      "url": "https://fred.stlouisfed.org/series/UMCSENT",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1952-11-01",
+      "last_observation": "2026-10-01",
+      "rows": 888,
+      "sha256": "8ab8b6655358fddfa9f5ea2c8ead60081c37a84570d79f41e8c0aa5a06058d96"
+    },
+    {
+      "series_id": "PCE",
+      "name": "Personal Consumption (Nominal)",
+      "frequency": "Monthly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/PCE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCE",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1959-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 814,
+      "sha256": "253fbcab6040177ee185d9e7607380c4e43a7c77c7de5dd17f18e481b825d085"
+    },
+    {
+      "series_id": "PCEC96",
+      "name": "Real Personal Consumption",
+      "frequency": "Monthly, chained 2017 $B",
+      "url": "https://fred.stlouisfed.org/series/PCEC96",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEC96",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2007-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 238,
+      "sha256": "3aaba79dd7cd00c0ce4c33c84956eb9f3fa64a3c4473ce6ec8d075b6ec2b4a84"
+    },
+    {
+      "series_id": "DSPIC96",
+      "name": "Real Disposable Personal Income",
+      "frequency": "Monthly, chained 2017 $B",
+      "url": "https://fred.stlouisfed.org/series/DSPIC96",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DSPIC96",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1959-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 814,
+      "sha256": "03a41ba16e3d9389ec9b9ef91a915f338c3a9f1d366414a3d83e10f409c335f8"
+    },
+    {
+      "series_id": "PSAVERT",
+      "name": "Personal Saving Rate",
+      "frequency": "Monthly, percent",
+      "url": "https://fred.stlouisfed.org/series/PSAVERT",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSAVERT",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1959-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 814,
+      "sha256": "88ca80cff17bd9d28e242781ea4452802e0c5b5879dcbe55d8bd100c20fd9569"
+    }
+  ]
+}

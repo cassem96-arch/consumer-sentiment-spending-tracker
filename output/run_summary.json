@@ -1,0 +1,30 @@
+{
+  "cleaning": {
+    "frequency": "monthly",
+    "warmup_start": "2023-01-01",
+    "analysis_start": "2024-01-01",
+    "common_end_date": "2026-10-01",
+    "rows_loaded": 46,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 0,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "UMCSENT": 0,
+      "PCE": 0,
+      "PCEC96": 0,
+      "DSPIC96": 0,
+      "PSAVERT": 0
+    },
+    "total_ffilled_cells": 0,
+    "rows_kept_with_warmup": 46,
+    "obs_in_window": 34,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "UMCSENT",
+    "regime_label": "Consumer Sentiment",
+    "q33": 53.6,
+    "q67": 67.9
+  },
+  "primary_series": "UMCSENT"
+}

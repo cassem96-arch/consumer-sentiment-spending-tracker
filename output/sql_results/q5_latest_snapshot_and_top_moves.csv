@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2025-06-01,UMCSENT,Consumer Sentiment Index,60.7,0.162835,Up,Downtrend,Medium,True
+2024-01-01,UMCSENT,Consumer Sentiment Index,79.0,0.133429,Up,Uptrend,High,False
+2025-03-01,UMCSENT,Consumer Sentiment Index,57.0,-0.119011,Down,Downtrend,Medium,True
+2026-07-01,UMCSENT,Consumer Sentiment Index,55.2,0.115152,Up,Downtrend,Medium,False
+2024-05-01,UMCSENT,Consumer Sentiment Index,69.1,-0.104922,Down,Uptrend,High,False
+2026-06-01,UMCSENT,Consumer Sentiment Index,49.5,0.104911,Up,Downtrend,Low,False
+2026-05-01,UMCSENT,Consumer Sentiment Index,44.8,-0.100402,Down,Downtrend,Low,False
+2025-02-01,UMCSENT,Consumer Sentiment Index,64.7,-0.097629,Down,Downtrend,Medium,True
+2025-04-01,UMCSENT,Consumer Sentiment Index,52.2,-0.084211,Down,Downtrend,Low,False
+2026-09-01,UMCSENT,Consumer Sentiment Index,48.1,-0.069632,Down,Uptrend,Low,False

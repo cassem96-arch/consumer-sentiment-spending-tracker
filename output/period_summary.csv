@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+UMCSENT,Consumer Sentiment Index,index,pct,69.7,48.0,-0.311334,44.8,2026-05-01,79.4,2024-03-01,-0.435768,2026-05-01,3,Downtrend,49.2667,49.55
+PCE,Personal Consumption (Nominal),$B,pct,19213.0,22562.2,0.174319,19239.6,2024-01-01,22562.2,2026-10-01,-0.00285,2025-01-01,14,Uptrend,22473.9,22282.0
+PCEC96,Real Personal Consumption,$B,pct,15780.4,17003.0,0.077476,15744.7,2024-01-01,17008.8,2026-09-01,-0.007257,2025-02-01,10,Uptrend,17000.4667,16920.6
+DSPIC96,Real Disposable Personal Income,$B,pct,17589.4,18460.3,0.049513,17679.6,2024-01-01,18460.3,2026-10-01,-0.006493,2025-05-01,5,Uptrend,18409.7667,18372.2
+PSAVERT,Personal Saving Rate,%,diff,6.6,4.1,-2.5,3.6,2026-09-01,7.2,2024-01-01,-3.6,2026-09-01,6,Downtrend,3.8667,4.0833

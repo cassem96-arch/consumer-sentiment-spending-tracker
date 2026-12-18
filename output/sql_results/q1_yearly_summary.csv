@@ -1,0 +1,16 @@
+series_id,series_name,year,obs_count,min_value,avg_value,max_value,unusual_moves
+DSPIC96,Real Disposable Personal Income,2024,12,17679.6,17827.8667,17963.9,1.0
+DSPIC96,Real Disposable Personal Income,2025,12,17955.6,18118.8583,18208.6,3.0
+DSPIC96,Real Disposable Personal Income,2026,10,18221.3,18336.34,18460.3,1.0
+PCE,Personal Consumption (Nominal),2024,12,19239.6,19822.5,20458.7,8.0
+PCE,Personal Consumption (Nominal),2025,12,20400.4,20870.15,21336.0,1.0
+PCE,Personal Consumption (Nominal),2026,10,21383.1,22012.69,22562.2,5.0
+PCEC96,Real Personal Consumption,2024,12,15744.7,16029.5833,16370.1,4.0
+PCEC96,Real Personal Consumption,2025,12,16251.3,16450.5833,16615.4,1.0
+PCEC96,Real Personal Consumption,2026,10,16596.8,16815.34,17008.8,5.0
+PSAVERT,Personal Saving Rate,2024,12,5.1,6.2833,7.2,3.0
+PSAVERT,Personal Saving Rate,2025,12,4.9,5.4083,6.2,1.0
+PSAVERT,Personal Saving Rate,2026,10,3.6,4.49,5.6,2.0
+UMCSENT,Consumer Sentiment Index,2024,12,66.4,72.5417,79.4,0.0
+UMCSENT,Consumer Sentiment Index,2025,12,51.0,57.5833,71.7,3.0
+UMCSENT,Consumer Sentiment Index,2026,10,44.8,51.34,56.6,0.0
